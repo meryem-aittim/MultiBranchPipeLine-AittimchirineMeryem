@@ -1,6 +1,7 @@
 package com.tp;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
 class CalculatriceTest {
@@ -15,5 +16,15 @@ class CalculatriceTest {
     @Test
     void testSoustraction() {
         assertEquals(2, calc.soustraction(5, 3));
+    }
+
+    @Test
+    void testDivision() {
+        assertEquals(2.0, calc.division(6, 3));
+    }
+
+    @Test
+    void testDivisionParZero() {
+        assertThrows(IllegalArgumentException.class, () -> calc.division(5, 0));
     }
 }
