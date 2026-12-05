@@ -16,4 +16,9 @@ class CalculatriceTest {
     void testSoustraction() {
         assertEquals(2, calc.soustraction(5, 3));
     }
+
+    @Test
+    void testMultiplication() {
+        assertEquals(15, calc.multiplication(5, 3));
+    }
 }

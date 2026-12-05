@@ -10,9 +10,14 @@ public class Calculatrice {
         return a - b;
     }
 
+    public int multiplication(int a, int b) {
+        return a * b;
+    }
+
     public static void main(String[] args) {
         Calculatrice c = new Calculatrice();
         System.out.println("5 + 3 = " + c.addition(5, 3));
         System.out.println("5 - 3 = " + c.soustraction(5, 3));
+        System.out.println("5 * 3 = " + c.multiplication(5, 3));
     }
 }
